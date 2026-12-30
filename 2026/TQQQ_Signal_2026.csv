@@ -189,3 +189,63 @@ date,signal_symbol,trade_symbol,regime,vix_regime,signal_close,trade_close,rsi,t
 2026-10-01,QQQ,TQQQ,BULL,VIX_BULL,742.03,78.73,61.47,100.00,99.98,HOLD,0.00,7.26,Diff below min rebalance change
 2026-10-02,QQQ,TQQQ,BULL,VIX_BULL,749.58,81.01,65.40,100.00,99.98,HOLD,0.00,10.36,Diff below min rebalance change
 2026-10-05,QQQ,TQQQ,BULL,VIX_BULL,756.20,83.12,68.44,100.00,99.98,HOLD,0.00,13.23,Diff below min rebalance change
+2026-10-06,QQQ,TQQQ,BULL,VIX_BULL,759.66,84.25,69.93,100.00,99.98,HOLD,0.00,14.77,Diff below min rebalance change
+2026-10-07,QQQ,TQQQ,BULL,VIX_BULL,757.73,83.62,68.01,100.00,99.98,HOLD,0.00,13.92,Diff below min rebalance change
+2026-10-08,QQQ,TQQQ,BULL,VIX_BULL,747.58,80.23,58.83,100.00,99.98,HOLD,0.00,9.30,Diff below min rebalance change
+2026-10-09,QQQ,TQQQ,BULL,VIX_BULL,751.27,81.28,60.90,100.00,99.98,HOLD,0.00,10.73,Diff below min rebalance change
+2026-10-12,QQQ,TQQQ,BULL,VIX_BULL,746.04,79.61,56.56,100.00,99.98,HOLD,0.00,8.45,Diff below min rebalance change
+2026-10-13,QQQ,TQQQ,BULL,VIX_BULL,743.57,78.81,54.59,100.00,99.98,HOLD,0.00,7.36,Diff below min rebalance change
+2026-10-14,QQQ,TQQQ,BULL,VIX_BULL,728.95,74.12,44.65,100.00,99.97,HOLD,0.00,0.98,Diff below min rebalance change
+2026-10-15,QQQ,TQQQ,BULL,VIX_BULL,728.00,73.82,44.09,0.00,0.00,SELL_TQQQ,-99.97,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure | Trade: SELL TQQQ
+2026-10-16,QQQ,TQQQ,CHOP,VIX_CHOP,709.80,68.21,35.00,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-10-19,QQQ,TQQQ,CHOP,VIX_BULL,718.36,70.64,41.15,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic cooldown active | No change vs current exposure
+2026-10-20,QQQ,TQQQ,CHOP,VIX_BULL,717.63,70.41,40.79,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic cooldown active | No change vs current exposure
+2026-10-21,QQQ,TQQQ,CHOP,VIX_BULL,725.20,72.61,45.98,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic cooldown active | No change vs current exposure
+2026-10-22,QQQ,TQQQ,CHOP,VIX_BULL,704.47,66.42,36.54,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic cooldown active | No change vs current exposure
+2026-10-23,QQQ,TQQQ,CHOP,VIX_BULL,704.40,66.29,36.51,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic cooldown active | No change vs current exposure
+2026-10-26,QQQ,TQQQ,CHOP,VIX_BULL,712.20,68.43,41.73,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-10-27,QQQ,TQQQ,CHOP,VIX_BULL,721.25,71.04,47.16,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-10-28,QQQ,TQQQ,BULL,VIX_BULL,725.61,72.36,49.59,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-10-29,QQQ,TQQQ,CHOP,VIX_BULL,715.34,69.26,44.40,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-10-30,QQQ,TQQQ,CHOP,VIX_CHOP,690.49,62.01,34.88,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-02,QQQ,TQQQ,CHOP,VIX_CHOP,681.09,59.46,32.08,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-03,QQQ,TQQQ,CHOP,VIX_CHOP,685.28,60.55,34.60,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-04,QQQ,TQQQ,CHOP,VIX_BULL,691.95,62.24,38.52,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-11-05,QQQ,TQQQ,BEAR_PENDING,VIX_CHOP,647.05,50.47,26.86,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-06,QQQ,TQQQ,BEAR_PENDING,VIX_CHOP,656.10,52.25,31.37,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-09,QQQ,TQQQ,CHOP,VIX_BULL,679.35,57.58,41.37,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-10,QQQ,TQQQ,CHOP,VIX_BULL,674.76,56.56,40.12,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic cooldown active | No change vs current exposure
+2026-11-11,QQQ,TQQQ,CHOP,VIX_BULL,690.38,60.44,46.06,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-11-12,QQQ,TQQQ,CHOP,VIX_BULL,688.17,59.88,45.38,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-11-13,QQQ,TQQQ,CHOP,VIX_BULL,679.89,57.68,42.81,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-11-16,QQQ,TQQQ,BEAR_PENDING,VIX_CHOP,661.75,53.03,37.76,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-17,QQQ,TQQQ,BEAR_PENDING,VIX_CHOP,656.95,51.81,36.53,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | No change vs current exposure
+2026-11-18,QQQ,TQQQ,BEAR,VIX_CHOP,659.51,52.44,37.69,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-11-19,QQQ,TQQQ,BEAR,VIX_CHOP,645.04,49.01,33.91,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-11-20,QQQ,TQQQ,BEAR,VIX_BEAR,608.45,41.20,26.63,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-11-23,QQQ,TQQQ,BEAR,VIX_CHOP,651.03,49.10,42.18,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-11-24,QQQ,TQQQ,BEAR,VIX_CHOP,638.10,46.19,39.45,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-11-25,QQQ,TQQQ,BEAR,VIX_CHOP,633.93,45.28,38.58,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-11-27,QQQ,TQQQ,BEAR,VIX_CHOP,650.99,48.85,44.01,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-11-30,QQQ,TQQQ,BEAR,VIX_CHOP,658.15,50.37,46.16,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | Diff below min rebalance change | No change vs current exposure
+2026-12-01,QQQ,TQQQ,CHOP,VIX_BULL,670.12,53.13,49.65,0.00,0.00,HOLD,0.00,0.57,Panic cooldown active | No change vs current exposure
+2026-12-02,QQQ,TQQQ,BEAR_PENDING,VIX_BULL,666.26,52.27,48.56,10.00,0.00,HOLD,0.00,0.57,Panic re-entry lock | Blocked: only long on BULL after BEAR | Targets suppressed | Diff below min rebalance change
+2026-12-03,QQQ,TQQQ,CHOP,VIX_BULL,672.16,53.67,50.35,10.05,0.00,HOLD,0.00,0.57,Panic re-entry lock | Blocked: only long on BULL after BEAR | Blocked: no buys in CHOP until BULL | Targets suppressed | Diff below min rebalance change
+2026-12-04,QQQ,TQQQ,BEAR_PENDING,VIX_CHOP,654.41,49.39,45.24,10.00,0.00,HOLD,0.00,0.57,Panic re-entry lock | Blocked: only long on BULL after BEAR | Targets suppressed | Diff below min rebalance change
+2026-12-07,QQQ,TQQQ,BEAR_PENDING,VIX_CHOP,644.16,47.02,42.55,10.00,0.00,HOLD,0.00,0.57,Panic re-entry lock | Blocked: only long on BULL after BEAR | Targets suppressed | Diff below min rebalance change
+2026-12-08,QQQ,TQQQ,BEAR,VIX_CHOP,649.73,48.19,44.48,0.00,0.00,HOLD,0.00,0.57,Panic trigger active | Panic trigger active (day low vs prior close) | Diff below min rebalance change | No change vs current exposure
+2026-12-09,QQQ,TQQQ,BEAR,VIX_CHOP,653.69,49.12,45.87,0.00,0.00,HOLD,0.00,0.57,Diff below min rebalance change | No change vs current exposure
+2026-12-10,QQQ,TQQQ,BEAR,VIX_CHOP,634.03,44.63,40.45,0.00,0.00,HOLD,0.00,0.57,Diff below min rebalance change | No change vs current exposure
+2026-12-11,QQQ,TQQQ,BEAR,VIX_CHOP,640.57,45.92,42.87,0.00,0.00,HOLD,0.00,0.57,Diff below min rebalance change | No change vs current exposure
+2026-12-14,QQQ,TQQQ,BEAR,VIX_CHOP,631.80,44.06,40.49,0.00,0.00,HOLD,0.00,0.57,Diff below min rebalance change | No change vs current exposure
+2026-12-15,QQQ,TQQQ,BEAR,VIX_CHOP,626.53,42.94,39.09,0.00,0.00,HOLD,0.00,0.57,Diff below min rebalance change | No change vs current exposure
+2026-12-16,QQQ,TQQQ,BEAR,VIX_CHOP,638.94,45.45,44.01,0.00,0.00,HOLD,0.00,0.57,Diff below min rebalance change | No change vs current exposure
+2026-12-17,QQQ,TQQQ,BEAR,VIX_CHOP,667.39,51.51,53.31,0.00,0.00,HOLD,0.00,0.57,Diff below min rebalance change | No change vs current exposure
+2026-12-18,QQQ,TQQQ,CHOP,VIX_BULL,677.90,53.88,56.21,91.29,0.00,HOLD,0.00,0.57,Blocked: only long on BULL after BEAR | Blocked: no buys in CHOP until BULL | Targets suppressed | Diff below min rebalance change
+2026-12-21,QQQ,TQQQ,BULL,VIX_BULL,677.99,54.19,56.24,100.00,99.98,BUY_TQQQ,99.98,0.57,Trade: BUY TQQQ
+2026-12-22,QQQ,TQQQ,BEAR_PENDING,VIX_BULL,669.19,51.89,53.04,10.00,99.98,HOLD,-89.99,-3.70,Hold blocked
+2026-12-23,QQQ,TQQQ,BULL,VIX_BULL,677.26,53.72,55.54,100.00,99.98,HOLD,0.00,-0.30,Diff below min rebalance change
+2026-12-24,QQQ,TQQQ,BULL,VIX_BULL,680.84,54.49,56.64,100.00,99.98,HOLD,0.00,1.12,Diff below min rebalance change
+2026-12-28,QQQ,TQQQ,BULL,VIX_BULL,678.67,54.01,55.74,100.00,99.98,HOLD,0.00,0.23,Diff below min rebalance change
+2026-12-29,QQQ,TQQQ,CHOP,VIX_BULL,674.72,53.01,54.05,0.00,99.98,HOLD,-99.98,-1.62,Blocked: CHOP confirm window | Diff below min rebalance change
+2026-12-30,QQQ,TQQQ,BEAR_PENDING,VIX_BULL,669.46,51.76,51.81,10.00,10.00,SELL_TQQQ,-89.99,-3.94,Blocked: only long on BULL after BEAR | Trade: SELL TQQQ
