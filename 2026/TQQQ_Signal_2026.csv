@@ -249,4 +249,4 @@ date,signal_symbol,trade_symbol,regime,vix_regime,signal_close,trade_close,rsi,t
 2026-12-28,QQQ,TQQQ,BULL,VIX_BULL,678.67,54.01,55.74,100.00,99.98,HOLD,0.00,0.23,Diff below min rebalance change
 2026-12-29,QQQ,TQQQ,CHOP,VIX_BULL,674.72,53.01,54.05,0.00,99.98,HOLD,-99.98,-1.62,Blocked: CHOP confirm window | Diff below min rebalance change
 2026-12-30,QQQ,TQQQ,BEAR_PENDING,VIX_BULL,669.63,51.82,51.88,10.00,10.00,SELL_TQQQ,-89.99,-3.83,Blocked: only long on BULL after BEAR | Trade: SELL TQQQ
-2026-12-31,QQQ,TQQQ,BEAR_PENDING,VIX_BULL,660.58,49.63,48.17,10.00,9.61,HOLD,0.00,-4.24,Blocked: only long on BULL after BEAR | Targets suppressed | Hold blocked | Diff below min rebalance change
+2026-12-31,QQQ,TQQQ,BEAR_PENDING,VIX_BULL,662.52,50.05,48.92,10.00,9.69,HOLD,0.00,-4.16,Blocked: only long on BULL after BEAR | Targets suppressed | Hold blocked | Diff below min rebalance change
